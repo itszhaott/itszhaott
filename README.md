@@ -1,12 +1,12 @@
-# Hi, I'm Tingting
+# Hi, I'm Tingting 👋
 
-**Head of Growth · 7+ years**
-I turn attention into qualified pipeline that converts.
+**Head of Growth · 7+ years · Mexico City**
 
-I build growth systems with n8n and Claude: bring in the right leads, qualify them automatically, and hand the good ones to sales with the context they need.
+I turn attention into qualified pipeline, with growth systems built on n8n + Claude.
 
-### Background
-- Growth and demand generation at UFUND (US real estate investment) and Evobike (e-bikes, Mexico)
-- IBM Full Stack Software Developer certificate
+Most funnels stop at "more leads". Mine go further: bring in the right people, filter out the wrong ones automatically, and hand sales only the leads worth calling, with the context to close.
 
-Mexico City
+### What that has looked like
+- **UFUND (US real estate investment):** built the investor funnel from scratch, from YouTube to landing page to CRM, with a quiz that screened out unqualified investors. 2,000+ investor leads, 40% of investors coming back each raise round.
+- **Evobike (e-bikes, Mexico):** led marketing as Marketing Director, from creative that spoke to commuters' daily frustration to dealer growth.
+- **Built my own AI tool** for automated creator outreach.
